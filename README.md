@@ -43,6 +43,12 @@ Watercolour botanical prints and the tropical wallpapers of old resort verandas:
 Run this command on your Omarchy 4 machine:
 
 ```sh
+omarchy theme install lanai
+```
+
+Installing by name comes from the Omarchy theme marketplace, which installs only the files Omarchy reads; the shell then takes its colors from `colors.toml`. For the full shell styling in `shell.toml` (sage selection, old-rose borders, a lighter bar), install from the repository instead:
+
+```sh
 omarchy theme install https://github.com/simoz/omarchy-lanai-theme
 ```
 
