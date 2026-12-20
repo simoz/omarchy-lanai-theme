@@ -50,23 +50,38 @@ To switch back, select your previous theme from Omarchy's theme menu.
 
 ## Shell
 
-Parchment surfaces, jungle-green text and old-rose borders carry through the bar, menus, launcher, notifications and authentication dialogs. Selected rows use a solid sage background. `shell.toml` defines the appearance; personal shell settings take precedence.
+Parchment surfaces, jungle-green text and old-rose borders carry through the bar, menus, launcher, notifications and authentication dialogs. Selected rows use a solid sage background. The bar sets near-black green text on light parchment; with a clear bar, Omarchy tints the mist behind the bar with that parchment, so the numbers stay readable over the busiest leaves. `shell.toml` defines the appearance; personal shell settings take precedence.
+
+## Desktop previews
+
+Captured live on **Omarchy 4.6.0**: the overview uses Banana leaves, the other screenshots Fan palm and hibiscus. Click a screenshot to open it at full size.
+
+[![Lanai with a git diff, Neovim and the terminal palette](docs/screenshots/hero.webp)](docs/screenshots/hero.webp)
+
+| Desktop | Terminal |
+| --- | --- |
+| [![Lanai desktop with Fan palm and hibiscus](docs/screenshots/desktop.webp)](docs/screenshots/desktop.webp) | [![Lanai terminal palette](docs/screenshots/terminal.webp)](docs/screenshots/terminal.webp) |
+| **Omarchy menu** | |
+| [![Lanai Omarchy menu](docs/screenshots/menu.webp)](docs/screenshots/menu.webp) | |
 
 ## Palette
+
+![Lanai palette](docs/palette.svg)
 
 | Role | Color |
 | --- | --- |
 | Parchment background | `#F1E7CF` |
 | Sand surfaces | `#E3D4B3` |
+| Bar parchment | `#F7F0DE` |
 | Jungle-green text | `#22341E` |
 | Old-rose accent | `#943D57` |
 | Leaf green | `#3F6326` |
 | Sage selection | `#D5DEC0` |
-| Secondary text | `#4A5A35` |
+| Secondary text | `#3E4A2B` |
 
 `colors.toml` contains the complete palette, including bright terminal variants. `icons.theme` selects `Yaru-sage`.
 
-Opaque-color contrast: primary text 10.82:1 on the background; primary text 9.53:1 on selection; secondary text 5.11:1 on sand surfaces. Every text and terminal color exceeds 4.5:1 on all background surfaces.
+Opaque-color contrast: primary text 10.82:1 on the background; primary text 9.53:1 on selection; secondary text 6.46:1 on sand surfaces. The bar uses near-black green text (`#14200F`) on light parchment (`#F7F0DE`), which also tints the mist Omarchy lays behind a clear bar. Every text and terminal color exceeds 4.5:1 on all background surfaces.
 
 ## Compatibility
 
@@ -74,7 +89,7 @@ The theme uses the Omarchy 4 central palette format. Omarchy generates applicati
 
 ## Image credits
 
-Artwork created for Lanai with OpenAI image generation (`gpt-image-2`). Wallpapers are 3840 × 2160, with no post-generation upscaling; gallery previews are reduced copies. The [prompt for each wallpaper](docs/prompts/README.md) is included.
+Artwork created for Lanai with OpenAI image generation (`gpt-image-2`). Wallpapers are 3840 × 2160, with no post-generation upscaling; gallery previews are reduced copies. Desktop screenshots were captured in a running Omarchy session. The [prompt for each wallpaper](docs/prompts/README.md) is included.
 
 ## License
 

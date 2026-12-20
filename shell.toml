@@ -2,9 +2,10 @@
 # Colors match colors.toml; personal layout and font settings remain machine-level.
 
 [bar]
-background = "#E3D4B3"
+# Light parchment: also tints the mist Omarchy lays behind a clear bar.
+background = "#F7F0DE"
 background-alpha = 1.0
-text = "#22341E"
+text = "#14200F"
 active = "#9B3328"
 scale-with-font = true
 size-horizontal = 26
@@ -111,7 +112,7 @@ accent = "#943D57"
 background = "#E3D4B3"
 background-alpha = 1.0
 text = "#22341E"
-placeholder = "#575E3D"
+placeholder = "#4A5233"
 text-error = "#9B3328"
 border = "#943D57"
 border-active = "#943D57"
