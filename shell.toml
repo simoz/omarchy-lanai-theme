@@ -13,27 +13,27 @@ size-vertical = 28
 
 [hyprland]
 active-border = "#943D57"
-active-border-foreground = "#22341E"
+active-border-foreground = "#1A2917"
 
 [controls]
-normal-color = "#22341E"
+normal-color = "#1A2917"
 normal-fill-alpha = 0.04
-normal-border = "#22341E"
+normal-border = "#1A2917"
 normal-border-width = 1
 normal-border-alpha = 0.4
-hover-cursor-color = "#22341E"
+hover-cursor-color = "#1A2917"
 hover-cursor-fill-alpha = 0.08
-hover-cursor-border = "#22341E"
+hover-cursor-border = "#1A2917"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.25
-focus-color = "#22341E"
+focus-color = "#1A2917"
 focus-fill-alpha = 0.08
 focus-border = "#943D57"
 focus-border-width = 1
 focus-border-alpha = 1.0
-selected-color = "#22341E"
+selected-color = "#1A2917"
 selected-fill-alpha = 0.18
-selected-border = "#22341E"
+selected-border = "#1A2917"
 selected-border-width = 0
 selected-border-alpha = 1.0
 pressed-fill-alpha = 0.22
@@ -49,21 +49,21 @@ base-size = 12
 [popups]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 border = "#943D57"
 border-alpha = 1.0
 
 [tooltip]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 border = "#943D57"
 border-alpha = 1.0
 
 [notifications]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 border = "#943D57"
 border-alpha = 1.0
 countdown = "#943D57"
@@ -71,35 +71,35 @@ countdown = "#943D57"
 [launcher]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 border = "#943D57"
 border-alpha = 1.0
 scrim = "#F1E7CF"
 scrim-alpha = 0.5
 selected-background = "#D5DEC0"
 selected-background-alpha = 1.0
-selected-text = "#22341E"
+selected-text = "#1A2917"
 selected-border = "#943D57"
 selected-border-alpha = 1.0
 
 [menu]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 border = "#943D57"
 border-alpha = 1.0
 scrim = "#F1E7CF"
 scrim-alpha = 0.5
 selected-background = "#D5DEC0"
 selected-background-alpha = 1.0
-selected-text = "#22341E"
+selected-text = "#1A2917"
 selected-border = "#943D57"
 selected-border-alpha = 1.0
 
 [polkit]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 text-error = "#9B3328"
 border = "#943D57"
 border-error = "#9B3328"
@@ -111,7 +111,7 @@ accent = "#943D57"
 [lock]
 background = "#E3D4B3"
 background-alpha = 1.0
-text = "#22341E"
+text = "#1A2917"
 placeholder = "#4A5233"
 text-error = "#9B3328"
 border = "#943D57"
@@ -124,8 +124,8 @@ selection-alpha = 1.0
 [image-picker]
 scrim = "#F1E7CF"
 scrim-alpha = 0.5
-text = "#22341E"
+text = "#1A2917"
 selected-border = "#943D57"
 selected-border-alpha = 1.0
-unselected-border = "#22341E"
+unselected-border = "#1A2917"
 unselected-border-alpha = 0.28

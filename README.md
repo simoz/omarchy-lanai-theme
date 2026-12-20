@@ -73,7 +73,7 @@ Captured live on **Omarchy 4.6.0**: the overview uses Banana leaves, the other s
 | Parchment background | `#F1E7CF` |
 | Sand surfaces | `#E3D4B3` |
 | Bar parchment | `#F7F0DE` |
-| Jungle-green text | `#22341E` |
+| Jungle-green text | `#1A2917` |
 | Old-rose accent | `#943D57` |
 | Leaf green | `#3F6326` |
 | Sage selection | `#D5DEC0` |
@@ -81,7 +81,7 @@ Captured live on **Omarchy 4.6.0**: the overview uses Banana leaves, the other s
 
 `colors.toml` contains the complete palette, including bright terminal variants. `icons.theme` selects `Yaru-sage`.
 
-Opaque-color contrast: primary text 10.82:1 on the background; primary text 9.53:1 on selection; secondary text 6.46:1 on sand surfaces. The bar uses near-black green text (`#14200F`) on light parchment (`#F7F0DE`), which also tints the mist Omarchy lays behind a clear bar. Every text and terminal color exceeds 4.5:1 on all background surfaces.
+Opaque-color contrast: primary text 12.43:1 on the background; primary text 10.95:1 on selection; secondary text 6.46:1 on sand surfaces. The bar uses near-black green text (`#14200F`) on light parchment (`#F7F0DE`), which also tints the mist Omarchy lays behind a clear bar. Every text and terminal color exceeds 4.5:1 on all background surfaces.
 
 ## Compatibility
 
