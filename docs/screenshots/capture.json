@@ -2,23 +2,14 @@
   "name": "Lanai",
   "omarchy_version": "4.6.0.r8904.g851c554-1",
   "hyprland_version": "v0.57.2",
-  "captured_at": "2026-12-20T00:57:43Z",
-  "resolution": {
-    "width": 2467,
-    "height": 1270,
-    "scale": 1
-  },
-  "published_width": 1920,
-  "background": "06-fan-palm-hibiscus.webp",
+  "captured_at": "2026-12-20T01:50:24Z",
+  "resolution": { "width": 1744, "height": 981, "scale": 1 },
   "bar": "clear (personal setting), with the theme's mist",
-  "note": "Live captures from a running Omarchy session. hero and preview.png are native 1744 x 981 (16:9); desktop, menu and terminal come from the earlier 2467 x 1270 session.",
-  "hero": {
-    "resolution": {
-      "width": 1744,
-      "height": 981,
-      "scale": 1
-    },
-    "background": "01-foliage.webp",
-    "layout": "a git diff terminal above Neovim and a palette terminal on the left half, wallpaper on the right; no system monitor, so no usernames, processes or network details"
-  }
+  "backgrounds": {
+    "hero": "01-foliage.webp",
+    "desktop": "06-fan-palm-hibiscus.webp",
+    "terminal": "06-fan-palm-hibiscus.webp",
+    "menu": "06-fan-palm-hibiscus.webp"
+  },
+  "note": "Live captures from a running Omarchy session at native 16:9, with foreground #1A2917. hero.png is also preview.png. No system monitor is shown, so no usernames, processes or network details."
 }
