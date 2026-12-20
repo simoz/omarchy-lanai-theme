@@ -1,0 +1,33 @@
+# Lanai — parchment surfaces, jungle-green text, rose accent and sage selection.
+mode = "light"
+
+accent = "#943D57"
+selection = "#D5DEC0"
+muted = "#575E3D"
+
+background = "#F1E7CF"
+dark_background = "#EADDC0"
+darker_background = "#E3D4B3"
+lighter_background = "#E3D4B3"
+
+foreground = "#22341E"
+dark_foreground = "#4A5A35"
+light_foreground = "#2F4527"
+bright_foreground = "#1A2917"
+
+red = "#9B3328"
+yellow = "#6D590E"
+orange = "#92451C"
+green = "#3F6326"
+cyan = "#2B6359"
+blue = "#2F5A7A"
+magenta = "#8E3D63"
+brown = "#7A5230"
+
+# Bright ANSI variants remain dark enough for the light canvas.
+bright_red = "#A2362F"
+bright_yellow = "#675A11"
+bright_green = "#33662D"
+bright_cyan = "#20645C"
+bright_blue = "#2A5F82"
+bright_magenta = "#7E4673"

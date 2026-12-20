@@ -1,0 +1,130 @@
+# Lanai shell appearance for Omarchy 4.
+# Colors match colors.toml; personal layout and font settings remain machine-level.
+
+[bar]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+active = "#9B3328"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "#943D57"
+active-border-foreground = "#22341E"
+
+[controls]
+normal-color = "#22341E"
+normal-fill-alpha = 0.04
+normal-border = "#22341E"
+normal-border-width = 1
+normal-border-alpha = 0.4
+hover-cursor-color = "#22341E"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#22341E"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.25
+focus-color = "#22341E"
+focus-fill-alpha = 0.08
+focus-border = "#943D57"
+focus-border-width = 1
+focus-border-alpha = 1.0
+selected-color = "#22341E"
+selected-fill-alpha = 0.18
+selected-border = "#22341E"
+selected-border-width = 0
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+border = "#943D57"
+border-alpha = 1.0
+
+[tooltip]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+border = "#943D57"
+border-alpha = 1.0
+
+[notifications]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+border = "#943D57"
+border-alpha = 1.0
+countdown = "#943D57"
+
+[launcher]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+border = "#943D57"
+border-alpha = 1.0
+scrim = "#F1E7CF"
+scrim-alpha = 0.5
+selected-background = "#D5DEC0"
+selected-background-alpha = 1.0
+selected-text = "#22341E"
+selected-border = "#943D57"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+border = "#943D57"
+border-alpha = 1.0
+scrim = "#F1E7CF"
+scrim-alpha = 0.5
+selected-background = "#D5DEC0"
+selected-background-alpha = 1.0
+selected-text = "#22341E"
+selected-border = "#943D57"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+text-error = "#9B3328"
+border = "#943D57"
+border-error = "#9B3328"
+border-alpha = 1.0
+scrim = "#F1E7CF"
+scrim-alpha = 0.5
+accent = "#943D57"
+
+[lock]
+background = "#E3D4B3"
+background-alpha = 1.0
+text = "#22341E"
+placeholder = "#575E3D"
+text-error = "#9B3328"
+border = "#943D57"
+border-active = "#943D57"
+border-error = "#9B3328"
+border-alpha = 1.0
+selection = "#D5DEC0"
+selection-alpha = 1.0
+
+[image-picker]
+scrim = "#F1E7CF"
+scrim-alpha = 0.5
+text = "#22341E"
+selected-border = "#943D57"
+selected-border-alpha = 1.0
+unselected-border = "#22341E"
+unselected-border-alpha = 0.28
